@@ -7,7 +7,7 @@
         <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
 
 
-        <!-- Declaración manual de entidades -->
+        <!-- Declaración manual de entidadess -->
         <class>mx.desarollo.entity.Alumno</class>
         <class>mx.desarollo.entity.Usuario</class>
 
